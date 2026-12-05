@@ -7,3 +7,9 @@ One note per concept (template: `Templates/Concept Note`). The `[[links]]` in th
 - [[Image as a NumPy Array]]
 - [[RGB Color Channels]]
 - [[Colormaps]]
+
+## Section 3 · Image Basics with OpenCV
+- [[OpenCV BGR vs RGB]]
+- [[Resizing and Flipping]]
+- [[Drawing Shapes and Text]]
+- [[Mouse Callbacks and Event Loops]]

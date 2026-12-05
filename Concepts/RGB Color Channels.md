@@ -15,7 +15,7 @@ A color image stores three separate grayscale layers, one per primary color. Eac
 | `img[:,:,1]` | Green |
 | `img[:,:,2]` | Blue |
 
-> ⚠️ OpenCV reads images in **BGR** order, so index 0 is Blue there. This will matter from Section 3 on (`cv2.cvtColor(img, cv2.COLOR_BGR2RGB)`).
+> ⚠️ OpenCV reads images in **BGR** order, so index 0 is Blue there. Details: [[OpenCV BGR vs RGB]] (`cv2.cvtColor(img, cv2.COLOR_BGR2RGB)`).
 
 ## Each channel as a grayscale image
 ![Channels as grayscale](../Images/02-channels-as-grayscale.png)

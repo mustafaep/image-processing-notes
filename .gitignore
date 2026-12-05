@@ -12,6 +12,9 @@ _private/
 DATA/
 data/
 
+# Files written by the code (copies of course images)
+Code/output/
+
 # OS / Python / Jupyter
 .DS_Store
 Thumbs.db
