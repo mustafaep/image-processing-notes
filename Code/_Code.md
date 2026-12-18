@@ -21,3 +21,9 @@ Notebooks read images from `../DATA/` (course data, not in the repo). `output/` 
 | `03-05-mouse-draw-rectangle.ipynb` | mouse callback: drag to draw rectangles + live-preview improvement |
 | `03-06-image-basics-assessment.ipynb` | Section 3 assessment: BGR→RGB, flip, face box, triangle, `fillPoly` |
 | `03-06-draw-red-circles-on-dog.py` | assessment script: right click draws empty red circles (run from the repo root) |
+
+## Section 4 · Image Processing
+| File | Topic |
+|---|---|
+| `04-01-color-mapping.ipynb` | RGB → HSV / HLS color spaces |
+| `04-02-blending-and-pasting-images.ipynb` | `addWeighted` blending, pasting with slicing, ROI, mask, `bitwise_or` with a mask, watermark pasted back |

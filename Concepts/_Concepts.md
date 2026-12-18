@@ -13,3 +13,8 @@ One note per concept (template: `Templates/Concept Note`). The `[[links]]` in th
 - [[Resizing and Flipping]]
 - [[Drawing Shapes and Text]]
 - [[Mouse Callbacks and Event Loops]]
+
+## Section 4 · Image Processing
+- [[Color Spaces - HSV and HLS]]
+- [[Blending Images]]
+- [[Pasting and Masking]]
